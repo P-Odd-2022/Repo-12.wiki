@@ -11,6 +11,6 @@
 |9|At what height from the ground the machine needs to be fixed?|Around 4.5feet from the ground level|
 |10|How often do you want to refill this machine?| Almost every week|
 |11|What should be the size of the machine?|
-|12|What quantity of ointement and other creams must be dispensed on each use?|
+|12|What quantity of ointment and other creams must be dispensed on each use?|2-3 ml on each use|
 |13|
 
