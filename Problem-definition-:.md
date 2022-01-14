@@ -32,4 +32,7 @@
 |5|Refill the container of machine everyday|
 ###  Client's Functions
 |Sl.no|Functions|
-|1|Machine should dispense cotton,ointment, 
+|-----|---------|
+|1|Machine should dispense cotton,ointment and bandages|
+|2|It should indicate power supply and when the container becomes empty|
+|3|It should possess Thermometer|
