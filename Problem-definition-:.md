@@ -35,7 +35,7 @@
 |5.|Refill the container of machine everyday|
 |6.|model should be completed around 2 to 3 months|
 
-### 1.3:Client's Functions
+### 1.3:Establish Functions
 |Sl.no|Functions|
 |-----|---------|
 |1.|Dispense cotton,ointment and bandages|
