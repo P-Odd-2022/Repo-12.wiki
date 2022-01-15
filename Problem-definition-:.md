@@ -9,11 +9,11 @@
 |6.|What should be the budget range of the machine?|Around Rs5000/-|Constraint|
 |7.|Should the machine be automatic or manual?|Semi-automatic |Objective|
 |8.|What are the other beneficial features that you want to include in the machine design?|The machine should be able to detect the required components ,and should be properly insulated to prevent electrocution |Function|
-|9.|At what height from the ground the machine needs to be fixed?|Around 4.5feet from the ground level |Constraint|
-|10.|How often do you want to refill this machine?| Every day |Constraint|
+|9.|At what height from the ground the machine need to be fixed?|Around 4.5feet from the ground level |Constraint|
+|10.|How often do you want to refill this machine?|Around one week|Constraint|
 |11.|What is the main benefit of the model?|To provide basic first aid items in emergency, and to treat minor injuries |Objective|
-|12.|What should be the size of the machine?|3*3*2 feet|Constraint|
-|13.|What quantity of ointment and other creams must be dispensed on each use?|3-4 ml on each use |Constraint|
+|12.|What should be the size of the machine?|3ft×3ft×2ft|Constraint|
+|13.|What quantity of ointment and other creams must be dispensed on each use?|4-5 ml on each use |Constraint|
 |14.|Where do you want to use the dispensing machine| In schools and colleges |Objective|
 |15.|What are the indicators in the machine? |Indicate power supply and indicate if the container becomes empty |Function|
 |16| What are the number of components to be stored in the vending machine|4-6 components|Constraint|
@@ -38,20 +38,20 @@
 ### 1.2:Client's Constraints
 |Sl.no|Constraints|
 |-----|-----------|
-|1.|Size should be 3*3*2 feet|
+|1.|Size should be 3ft×3ft×2ft|
 |2.|Around 5-10 peoples will use the machine each day|
 |3|The machine should be able to store 4-6 components|
 |4.|Budget should be within Rs5000|
 |5.|Machine should dispense 4-5 ml of ointments on each use|
-|6.|Refill the container of machine everyday|
+|6.|Refill the container of machine around once in a week|
 |7.| The machine should not occupy much space|
 |8.| The Model should be completed within 2 to 3 months|
 
 ### 1.3:Establish Functions
 |Sl.no|Functions|
 |-----|---------|
-|1.|Dispense cotton ,ointment and bandages etc.|
-|2.|  It should be able to detect the required components|
+|1.|Dispense cotton,ointment and bandages etc.|
+|2.|Detect the required components|
 |3.|Accept user's input|
 |4.|Indicate when the container becomes empty and indicate power supply|
-|5.|Dispense sanitizer and some medicine|
+|5.|Dispense some medicines|
