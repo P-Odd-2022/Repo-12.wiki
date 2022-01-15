@@ -17,7 +17,7 @@
 |14.|Where do you want to use the dispensing machine| In schools and colleges |Objective|
 |15.|What are the indicators in the machine? |Indicate power supply and indicate if the container becomes empty |Function|
 |16| What are the number of components to be stored in the vending machine|5-6|Constraint|
-|17| what are the other important features of the machine?| The machine should be durable and safe for all age groups ,strong enough to hold the weight of the components and the machine should not occupy much space, and use of standard parts in the machine. |Objective|
+|17| what are the other important features of the machine?| The machine should be durable and safe for all age groups, and use of standard parts in the machine. |Objective|
 
 
 
@@ -51,7 +51,7 @@
 |Sl.no|Functions|
 |-----|---------|
 |1.|Dispense cotton ,ointment and bandages etc.|
-|2.| The machine should be able to detect the required components|
+|2.|  It should be able to detect the required components|
 |3.|Accept user's input|
 |4.|Indicate when the container becomes empty and indicate power supply|
 |5.|Dispense sanitizer and some medicine|
