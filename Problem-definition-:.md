@@ -16,7 +16,7 @@
 |13.|What quantity of ointment and other creams must be dispensed on each use?|3-4 ml on each use |Constraint|
 |14.|Where do you want to use the dispensing machine| In schools and colleges |Objective|
 |15.|What are the indicators in the machine? |Indicate power supply and indicate if the container becomes empty |Function|
-|16| What are the number of components to be stored in the vending machine|
+|16| What are the number of components to be stored in the vending machine|5-6|Constraint|
 |17| what are the other important features of the machine?| The machine should be durable and safe for all age groups ,strong enough to hold the weight of the components and the machine should not occupy much space, and use of standard parts in the machine. |Objective|
 
 
