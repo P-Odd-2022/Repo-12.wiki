@@ -34,6 +34,11 @@
 |8.|It should be battery driven|
 |9.|It should be user friendly|
 
+
+## Problem definition 1.1
+_Design the semi-automatic first aid dispensing machine which should provide basic first aid requirements like cotton, bandages, ointments, sprain sprays & etc.and is battery driven,the machine should be fixed, durable and perfectly insulated so that it will be strong enough to hold weight of components and it will be user friendly, and safe for all age groups._
+
+
 ### 1.2:Client's Constraints
 |Sl.no|Constraints|
 |-----|-----------|
