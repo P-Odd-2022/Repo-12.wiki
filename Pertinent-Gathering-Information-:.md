@@ -27,4 +27,14 @@ As a solution to our need we have designed a semiautomatic vending machine for t
                ;= https://fabacademy.org/2019/labs/khairpur/machine/week15.html
 
 
-TABLE 1 ; INFORMATION ABOUT VARIOUS PARTS USED
+TABLE 1 : INFORMATION ABOUT VARIOUS PARTS USED
+|Sl.No|Parts|Mechanism/Working Principle|Image|Sources|
+|-----|-----|---------------------------|-----|-------|
+|1.|Arduino Mega| |![Arduino Mega](https://a.pololu-files.com/picture/0J3772.1200.jpg?bf814b1e0cfa36423693b4e9f559b0d3)| |
+|2.|IR Proximity sensors| |![IR Sensor](https://a.pololu-files.com/picture/0J7392.600x480.jpg?a62cf72bd6e7c8a83c6a87fe48bc05a5)
+|3.|Stepper motors| |![Stepper motor](https://a.pololu-files.com/picture/0J2280.440x480.jpg?82c52fb5c8727b3b7d16a0a6fd16dab6)
+|4.|LCD display|
+|5.|Continuous servo motors|
+|6.|A4988 Stepper motor drivers|
+|7.|12V 2A Power supply|
+      
