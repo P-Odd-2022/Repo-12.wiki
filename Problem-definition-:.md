@@ -18,7 +18,7 @@
 |15| What are the number of components to be stored in the vending machine?|4-6 components |Constraint|
 |16| what are the other important features of the machine?| It should be durable and safe for all age groups, and use of standard parts in the machine. |Objective|
 
-##  1.1:Client's Objectives:
+##  1.1:Client's Objectives:-
 |Sl.no |Objectives|
 |-----|---------|
 |1.|Machine should be semi-automatic|
@@ -36,7 +36,7 @@
 _To design a semi-automatic first aid dispensing machine, which can dispense basic first-aid requirements like cotton, bandages, ointments, sprain sprays etc.in terms of injuries and other minor emergencies. It should be battery driven ,fixed, durable and properly insulated . The machine should be strong enough to hold the weight of components. It should be user friendly and safe for all age groups. Use of standard components in the machine design is a must._
 
 
-##  1.2:Client's Constraints:
+ ## 1.2: Client's Constraints:-
 |Sl.no |Constraints|
 |-----|-----------|
 |1.|Size should be 3ft×3ft×2ft|
@@ -49,7 +49,7 @@ _To design a semi-automatic first aid dispensing machine, which can dispense bas
 ## PROBLEM DEFINITION 1.2
 _To design a semi-automatic first-aid dispensing machine, which can dispense basic first-aid requirements like cottton , bandages ,ointments , sprain sprays etc. in terms of injuries and other minor emergencies .It should be battery driven , fixed, durable and properly insulated. The machine should be strong enough to hold the weight of the components and it should be user friendly , safe for all age groups . Use of standard components in the machine design is a must .Around 4-5 people will be using this machine each day and it should be able to store around 4-6 components. The budget should be within Rs 5000.The container of the machine should be refilled every week and the model should be completed within 2-3 months._
 
-_## 1.3:Establish Functions:
+### 1.3: Establish Functions:-
 
 |Sl.no |Functions|
 |-----|---------|
