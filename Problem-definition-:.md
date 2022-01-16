@@ -35,8 +35,8 @@
 |9.|It should be user friendly|
 
 
-## Problem definition 1.1
-_Design the semi-automatic first aid dispensing machine which should provide basic first aid requirements like cotton, bandages, ointments, sprain sprays & etc.and is battery driven,the machine should be fixed, durable and perfectly insulated so that it will be strong enough to hold weight of components and it will be user friendly, and safe for all age groups._
+## PROBLEM DEFINITION 1.1
+_Design a semi-automatic first aid dispensing machine, which can dispense basic first-aid requirements like cotton, bandages, ointments, sprain sprays etc in terms of injuries and other minor emergencies. It should be battery driven ,fixed, durable and properly insulated . The machine should be strong enough to hold the weight of components. It should be user friendly and safe for all age groups. Use of standard components in the machine design is a must
 
 
 ### 1.2:Client's Constraints
@@ -49,7 +49,8 @@ _Design the semi-automatic first aid dispensing machine which should provide bas
 |5.|Machine should dispense 2-3 ml of ointments on each use|
 |6.|Refill the container of machine around once in a week|
 |7.|The Model should be completed within 2 to 3 months|
-
+## PROBLEM DEFINITION 1.2
+Design a semi-automatic first-aid dispensing machine, which can dispense basic first-aid requirements like cottton, bandages ,ointments , sprain sprays etc in terms of injuries and other minor emergencies .It should be battery driven , fixed, durable and properly insulated. The machine should be strong enough to hold the weight of the components and it should be user friendly , safe for all age groups . Use of standard components in the machine design is a must .Around 4-5 people will be using this machine each day and it should be able to store around 4-6 components. The budget should be within Rs 5000.The container of the machine should be refilled every week and the model should be completed within 2-3 months.
 ### 1.3:Establish Functions
 |Sl.no|Functions|
 |-----|---------|
@@ -57,3 +58,6 @@ _Design the semi-automatic first aid dispensing machine which should provide bas
 |2.|Detect the required components|
 |3.|Accept user's input|
 |4.|Indicate when the container becomes empty and indicate power supply|
+## PROBLEM DEFINITION 1.3
+Design a semi-automatic first-aid dispensing machine which can dispense basic first-aid requirements like cotton, bandages, ointments, sprain sprays etc. in terms of injuries and other minor emergencies.The machine should be battery driven , the machine should be fixed, durable and perfectly insulated and strong enough to hold the weight of the components and it should be user friendly , safe for all age groups . Safety and use of standard components in the machine design is a must . Around 4-5 people will be using this machine each day and it should be able to store around 4-6 components. The budget should be within Rs 5000. The container of the machine should be refilled every week and the  model should be completed within 2-3 months. 
+The machine should be able to detect the required components , accept users input , and indicate when the container becomes empty and also indicate power supply.
