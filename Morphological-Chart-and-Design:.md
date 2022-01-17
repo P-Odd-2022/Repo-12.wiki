@@ -5,7 +5,7 @@
 |  |     |Validate the response |
 |  |     |Display response|
 |  |     |Start the model|
-|2.|Select the item |Display contents |
-|  |     |Select the item|
-|  |     |Display the selected item|
-|3.|     
+|2.|Select the item |Process the code for selected item |
+|  |     |
+|  |     |  
+|3.|     |
