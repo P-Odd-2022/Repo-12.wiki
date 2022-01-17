@@ -34,7 +34,8 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 ### 1.Face Mask Vending Machine. 
 ![Face Mask Vending Machine](https://html.scribdassets.com/5nlj6x5e688rcq8h/images/8-2f9de18145.jpg)
 
-
+*This vending machine has 2 DC motors for two such spiral coils having two different types of masks respectively, these motors are driven by the L298N motor driver which is controlled by the ARDUINO NANO.
+*Initially the customer is prompted to insert the coin in the machine. The coin acceptor system will then validate the entered coin. If the coin passes the validation, the system calculates the total value of the coin and compares it with the price of the masks in the machine. If the value is equal to the price of the mask, then the mask will be dispensed from the vending machine.
 
 
 
