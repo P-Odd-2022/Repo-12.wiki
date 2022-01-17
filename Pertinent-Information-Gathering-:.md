@@ -28,4 +28,14 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 |5.|Continuous servo motors|A Continuous Rotation servo motor is a servo that does not have a limit on its range of motion. Instead of having the input signal determine which position the servo should rotate to, the continuous rotation servo relates the input to the speed of the output and direction. |![Servo motors](https://a.pololu-files.com/picture/0J11373.600x480.jpg?cec795038ab6cf263baf3b37535aa7d0)|https://islproducts.com/design-note/servo-motor-fundamentals/#:~:text=A%20Continuous%20Rotation%20servo%20motor,of%20the%20output%20and%20direction. |
 |6.|A4988 Stepper motor drivers|The A4988 driver allows microstepping by allowing intermediate step locations. This is achieved by energizing the coils with intermediate current levels.  |![Stepper motor driver](https://a.pololu-files.com/picture/0J10063.600x480.jpg?43ffa6383ebfb6fc12e943ec55a4e90c)|https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tutorial/#:~:text=The%20A4988%20driver%20allows%20microstepping,give%20800%20microsteps%20per%20revolution. |
 |7.|12V 2A Power supply|
-      
+   
+## Different Types of Models
+
+### 1.Face Mask Vending Machine. 
+![Face Mask Vending Machine](https://html.scribdassets.com/5nlj6x5e688rcq8h/images/8-2f9de18145.jpg)
+
+
+
+
+
+  
