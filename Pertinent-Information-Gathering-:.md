@@ -2,15 +2,6 @@
 
 ## _In present pandemic situation an institution needs a First aid kit in laboratory which dispenses cotton, bandages and ointment etc._
 
-### Team Members Details
-|Sl.No|StudentName|R.No|SRN|
-|-----|------------|----|---|
-|1|_Sunidhi Yaligar_|1609|01FE21BCS279|
-|2|_Sphoorti Kulkarni_|1658|01FE21BEC250|
-|3|_Puttaraj_ _Kajagar_|1606|01FE21BCS276|
-|4|_Adarsh Sidnal_|1616|01FE21BCS288|
-
-
 ## Engineering Exploration-
 
 “Engineering Exploration” is one of the unique outcomes of innovative education in undergraduate engineering this is team-taught course that focuses on problem solving, Engineering Design, Multi-disciplinary skills, Ethics and Data Acquisition and analysis. This course is co-designed and co-taught by faculty members drawn from multiple engineering disciplines & it follows Project Based Learning procedure. Students work in teams to solve identified problems. This course serve as a platform for peer learning and push students in Multi-disciplinary design thinking and this course is very very helpful to develop our skills in defining solutions to various problems and to implement better ideas to existing solutions.
@@ -27,7 +18,7 @@ As a solution to our need we have designed a semiautomatic vending machine for t
                ;= https://fabacademy.org/2019/labs/khairpur/machine/week15.html
 
 
-TABLE 1 : INFORMATION ABOUT VARIOUS PARTS USED
+## TABLE 1 : INFORMATION ABOUT VARIOUS PARTS USED
 |Sl.No|Parts|Mechanism/Working Principle|Image|Sources|
 |-----|-----|---------------------------|-----|-------|
 |1.|Arduino Mega|The Arduino Mega 2560 is a microcontroller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.|![Arduino Mega](https://a.pololu-files.com/picture/0J3772.1200.jpg?bf814b1e0cfa36423693b4e9f559b0d3)|[https://store.arduino.cc/products/arduino-mega-2560-rev3](Google) |
