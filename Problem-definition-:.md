@@ -53,9 +53,9 @@ _To design a semi-automatic first-aid dispensing machine, which can dispense bas
 
 |Sl.no |Functions|
 |-----|---------|
-|1.|Carry first aid items|
-|2.|Accept user's input|
-|3.|Dispense cotton ,ointment and bandages etc.|
+|1.|Accept user's input|
+|2.|Dispense cotton ,ointment and bandages etc.|
+|3.|Detect the required components|
 |4.|Indicate when the container becomes empty and indicate power supply|
 
 ### PROBLEM DEFINITION 1.3
