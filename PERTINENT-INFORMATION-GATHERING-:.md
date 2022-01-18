@@ -54,6 +54,7 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 # MODEL 3:
 ## FIRST AID VENDING MACHINE:
 ![Screenshot_20220118-144122~2-01](https://user-images.githubusercontent.com/97144449/149973044-a870d8ef-a8de-44c2-a80f-a8baa9704822.jpeg)
+![Screenshot_20220118-144136~2](https://user-images.githubusercontent.com/97144449/149973621-d725590a-46de-4d11-a6b6-66b0b7dab717.png)
 
  
 *  The major concept of the first aid kit aims to help people more easily access to first aid and give people safe and convenient user experience. The first aid kit should not only be a container. It can be much more functional by design.
