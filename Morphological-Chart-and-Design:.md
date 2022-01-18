@@ -6,6 +6,6 @@
 |  |     |Display response|
 |  |     |Start the model|
 |2.|Select the item |Process the code for selected item |
-|  |     |
-|  |     |  
-|3.|     |
+|  |     |Select the item|
+|3.|Carry basic first aid items |Build separate compartments to store items compactly |
+|3.|Dispense the items |Send signals      |
