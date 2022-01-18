@@ -46,4 +46,9 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 * This vending machine is based on arduino board which is further connected to continuous rotating stepper motor and further connected to dc motor for movement and rail system is attached to it to collect the item .
 * Input is taken via frontal panel and every item is given a unique code and which has to be entered by the user and it is further processed .
 * the ardiuno board will make the movement of the rail system the rail will reach the correct compartment and collects the item and bring it to the dispenser .
-* the item is further dispensed and will be collected by the user .    
+* the item is further dispensed and will be collected by the user . 
+
+# MODEL 3:
+## FIRST AID VENDING MACHINE:
+
+   
