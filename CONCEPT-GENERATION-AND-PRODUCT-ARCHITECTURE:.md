@@ -28,7 +28,7 @@
 4.3 MORPHOLOGICAL CHART:-
 |SL.NO |FUNCTIONS| MEANS-1| MEANS-2 | MEANS-3 | MEANS-4 |
 |------|--------|---------|---------|---------|---------|
-|1.| Sensing |IR Sensor | Touch sensor |Electro optical sensors |
+|1.| Sensing |IR Sensor | Touch sensor |Electro optical sensors | Radio frequency identification|
 |2.|Input |Display buttons | Bluetooth module  |
 |3.| Dispensing components | Spring | metal spiral | Conveyer belt |
 |4.| Indications |Buzzer | LED Bulb lightening|
