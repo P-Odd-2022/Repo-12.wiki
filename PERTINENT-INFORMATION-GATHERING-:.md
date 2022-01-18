@@ -7,7 +7,7 @@
 “Engineering Exploration” is one of the unique outcomes of innovative education in undergraduate engineering this is team-taught course that focuses on problem solving, Engineering Design, Multi-disciplinary skills, Ethics and Data Acquisition and analysis. This course is co-designed and co-taught by faculty members drawn from multiple engineering disciplines & it follows Project Based Learning procedure. Students work in teams to solve identified problems. This course serve as a platform for peer learning and push students in Multi-disciplinary design thinking and this course is very very helpful to develop our skills in defining solutions to various problems and to implement better ideas to existing solutions.
 
 ### First aid dispensing machine: 
-
+![](https://github.com/P-Odd-2022/Repo-12/blob/main/reference.jpg?raw=true)
  
   First and immediate assistance given to any person suffering from either a minor or serious illness or injury is called first aid.First aid is promptly helping people who are suddenly sick or hurt.First aid is used at accidents to help an injured person until they get medical treatment.First aid is also used to help people who suddenly become sick, until help arrives or they can be taken to medical care. Hence there is a need of _**"first aid dispensing machines"**_ which are very useful in such emergency situations to provide immediate treatment. 
 Medicine vending machines dispense a variety of medications for pain relief, first aid, and wound care.
