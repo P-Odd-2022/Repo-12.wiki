@@ -1,13 +1,15 @@
  # Establishing Functions
 |Sl.No |Functions from User's perspective |Functions from Designer's perspective|
 |-----|------------------|---------|
-|1|detect the user | by sensing the card|
+|1.|Carry basic first aid items |Build separate compartments to store items compactly |
+|2|detect the user | by sensing the card|
 |  |         | Display the message "select your item"|
-|2.|Accept the response |Accept user's input |
+|3.|Accept the response |Accept user's input |
 |  |     |Validate the response |
 |  |     |Display response|
-|  |     |Start the model|
-|3.|Select the item |Process the code for selected item |
-|  |     |Select the item|
-|4.|Carry basic first aid items |Build separate compartments to store items compactly |
-|5.|Dispense the items |Send signals      |
+|  |     |Start the process|
+|4.|Select the item |detect the code of selected item |
+|  |     |process the code of selected item|
+|   |      | reach the correct item compartment |
+|5| collect the item| move to dispense outlet| 
+|6.|Dispense the items |Send signals      |
