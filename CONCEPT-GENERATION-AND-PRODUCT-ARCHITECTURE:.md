@@ -18,7 +18,7 @@
 #  4.2 FUNCTION TREE
 
 
-
+![Screenshot (2)_115443~2](https://user-images.githubusercontent.com/97144449/149997120-610f3bee-b5e2-4438-b7c2-7653f6be0ad6.png)
 
 
 
