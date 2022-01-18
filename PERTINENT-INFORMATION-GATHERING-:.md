@@ -75,11 +75,23 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 
 DETAILED DESCRIPTION OF THE ABOVE REFERENCE:
 
-https://bookbindingfox.com/2017/09/03/first-aid-vending-machine/
-MODEL 4
+https://bookbindingfox.com/2017/09/03/first-aid-vending-machine/                                                                                                           
+
+
+
+
+##  MODEL 4 :  Sanitizer dispensing machine
 
 
 ![](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/9c4cd046ca8dfd0493e381acd7f662b6926e8c12/sanitizer%20disp.jpg)
+
+
+How It works:
+When we need to have the sanitizer or wash our hands, the user’s hands are placed under the nozzle and before the sensor. The activated sensor will further activate a pump that dispenses a specific amount of sanitizer (or soap) from the nozzle. Modern sensors used in electronic faucets, electronic flush valves and electronic soap dispensers use Infrared light with wavelength in the range of 850 nm. The sensor employs an emitter and a collector. 
+
+The emitter emits pulses of infrared light while the collector, which is positioned to face in the same direction as the emitter, "sits" dormant waiting to sense the emitted pulses. When no hands are present in front of the device, no reflection of light takes place, and therefore, no pulse is sensed. When hands are present in the path of the emitted light, a portions of the emitted infrared light is bounced back in the direction of the collector which then becomes excited by the light (in the event a photodiode is used) and generates voltage to switch the pump on. If a photo transistor is utilized, then the photo transistor, upon sensing the infrared pulse, will simply switch the pump on and dispense the sanitizer or liquid soap
+
+Infrared sensors detect infrared energy that is emitted by one’s body heat. When hands are placed in the proximity of the sensor, the infrared energy quickly fluctuates. This fluctuation triggers the pump to activate and dispense the designated amount of soap
 
 
 
