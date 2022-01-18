@@ -28,7 +28,7 @@
 4.3 MORPHOLOGICAL CHART:-
 |SL.NO |FUNCTIONS| MEANS-1| MEANS-2 | MEANS-3 | MEANS-4 |
 |------|--------|---------|---------|---------|---------|
-|1.| Sensing |IR Sensor | Touch sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/b.jpg) |Electro optical sensors![](https://github.com/P-Odd-2022/Repo-12/blob/main/a.jpg) | Radio frequency identification|
+|1.| Sensing |IR Sensor | Touch sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/b.jpg) |Electro optical sensors![](https://github.com/P-Odd-2022/Repo-12/blob/main/a.jpg) | Radio frequency identification![](https://github.com/P-Odd-2022/Repo-12/blob/main/c.jpg)|
 |2.|Input |Display buttons | Bluetooth module  |
 |3.| Dispensing components | Spring | metal spiral | Conveyer belt |
 |4.| Indications |Buzzer | LED Bulb lightening|
