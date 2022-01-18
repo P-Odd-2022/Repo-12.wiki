@@ -12,4 +12,4 @@
 |  |     |process the code of selected item|
 |   |      | reach the correct item compartment |
 |5| collect the item| move to dispense outlet| 
-|6.|Dispense the items |Send signals      |
+|6.|Dispense the items |Send signal of completion of task     |
