@@ -76,4 +76,10 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 DETAILED DESCRIPTION OF THE ABOVE REFERENCE:
 
 https://bookbindingfox.com/2017/09/03/first-aid-vending-machine/
+MODEL 4
+
+
+![](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/9c4cd046ca8dfd0493e381acd7f662b6926e8c12/sanitizer%20disp.jpg)
+
+
 
