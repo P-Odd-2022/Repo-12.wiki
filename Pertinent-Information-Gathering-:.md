@@ -38,6 +38,12 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 * For handling the payment part we have a coin acceptor module that accepts only 5Rs coins. The machine accepts only the coins it is programmed to accept and reject others. The accepted coins are deposited in a container.
 * Initially the customer is prompted to insert the coin in the machine. The coin acceptor system will then validate the entered coin. If the coin passes the validation, the system calculates the total value of the coin and compares it with the price of the masks in the machine. If the value is equal to the price of the mask, then the mask will be dispensed from the vending machine.
 
+## MODEL 2;
+### 2.DIY Vending machine - Arduino based vending machine
+![](https://howtomechatronics.com/wp-content/uploads/2017/11/Arduino-Vending-Machine-with-carrier-system.jpg)
 
 
-  
+* This vending machine is based on arduino board which is further connected to continuous rotating stepper motor and further connected to dc motor for movement and rail system is attached to it to collect the item .
+* Input is taken via frontal panel and every item is given a unique code and which has to be entered by the user and it is further processed .
+* the ardiuno board will make the movement of the rail system the rail will reach the correct compartment and collects the item and bring it to the dispenser .
+* the item is further dispensed and will be collected by the user .    
