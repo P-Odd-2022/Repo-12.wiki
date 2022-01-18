@@ -30,6 +30,6 @@
 |------|--------|---------|---------|---------|---------|
 |1.| Sensing |IR Sensor | Touch sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/b.jpg) |Electro optical sensors![](https://github.com/P-Odd-2022/Repo-12/blob/main/a.jpg) | Radio frequency identification![](https://github.com/P-Odd-2022/Repo-12/blob/main/c.jpg)|
 |2.|Input |Display buttons | Bluetooth module  |
-|3.| Dispensing components | Spring | metal spiral | Conveyer belt |
+|3.| Dispensing components | Spring | metal spiral![](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/94d86c7547260aa00b21145379f7528b1ec24272/e.jpg) | Conveyer belt |
 |4.| Indications |Buzzer | LED Bulb lightening|
 
