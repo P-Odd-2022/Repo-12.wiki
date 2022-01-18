@@ -50,6 +50,7 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 
 # MODEL 3:
 ## FIRST AID VENDING MACHINE:
-![Screenshot_20220118-144122~2-01](https://user-images.githubusercontent.com/97144449/149945078-1c263d03-a010-4cd9-8b4c-484701fa27e2.jpeg)
+![Screenshot_20220118-144122~2-01](https://user-images.githubusercontent.com/97144449/149945078-1c263d03-a010-4cd9-8b4c-484701fa27e2.jpeg)![Screenshot_20220118-144129~4-01](https://user-images.githubusercontent.com/97144449/149945799-cd2c506f-b7bf-4040-8e32-def401cf6263.jpeg)
+
   ![Screenshot_20220118-144136~2-01](https://user-images.githubusercontent.com/97144449/149945565-82deb14c-ef20-4995-825d-675faa0fe0e5.jpeg)
  
