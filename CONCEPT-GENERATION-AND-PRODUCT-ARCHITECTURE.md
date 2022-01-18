@@ -1,4 +1,4 @@
- # Establishing Functions
+ # 4.1 Establishing Functions
 |Sl.No |Functions from User's perspective |Functions from Designer's perspective|
 |-----|------------------|---------|
 |1.|Carry basic first aid items |Build separate compartments to store items compactly |
@@ -12,4 +12,7 @@
 |  |     |process the code of selected item|
 |   |      | reach the correct item compartment |
 |5| collect the item| move to dispense outlet| 
-|6.|Dispense the items |Send signal of completion of task     |
+|6.|Dispense the items |Send signal of completion of taSK|
+
+
+#  4.2 FUNCTION TREE
