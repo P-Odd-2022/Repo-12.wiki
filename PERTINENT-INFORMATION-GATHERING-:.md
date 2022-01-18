@@ -1,6 +1,7 @@
 # Need Statement :-
 
 ## _In present pandemic situation an institution needs a First aid kit in laboratory which dispenses cotton, bandages and ointment etc.
+![](https://github.com/P-Odd-2022/Repo-12/blob/main/first%20aid.jpg?raw=true)
 
 
 ## Engineering Exploration-
