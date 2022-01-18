@@ -54,19 +54,19 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 
   ![Screenshot_20220118-144136~2-01](https://user-images.githubusercontent.com/97144449/149945565-82deb14c-ef20-4995-825d-675faa0fe0e5.jpeg)
  
-### The major concept of the first aid kit aims to help people more easily access to first aid and give people safe and convenient user experience. The first aid kit should not only be a container. It can be much more functional by design.
+*  The major concept of the first aid kit aims to help people more easily access to first aid and give people safe and convenient user experience. The first aid kit should not only be a container. It can be much more functional by design.
 
-### Firstly, we identified barriers of using the existing box. We assumed some emergent situations, which include hand cut, burns, scald and bruise. We also assumed some extreme situations like serious injury, and extreme environment like earthquake and tsunami. In these situations, the barriers are:
+*  Firstly, we identified barriers of using the existing box. We assumed some emergent situations, which include hand cut, burns, scald and bruise. We also assumed some extreme situations like serious injury, and extreme environment like earthquake and tsunami. In these situations, the barriers are:
 
-### 1.Hard to open kit and use tools by one hand
-### 2.Confuse using some tools
-### 3.Language barriers
-### 4.Hard to find and use in dark situation
-### 5.Arrangement and layout
+*  1.Hard to open kit and use tools by one hand
+*  2.Confuse using some tools
+*  3.Language barriers
+*  4.Hard to find and use in dark situation
+*  5.Arrangement and layout
 
-### The most usage of the first aid kit is scratch or cut on hand. So, successfully accessing the first aid by using one hand is a vital point. In some extreme situation, the building stop power supply, this small box will be very hard to find in dark. So, we may provide lights by using luminous material or install a LED light on the box.
+* The most usage of the first aid kit is scratch or cut on hand. So, successfully accessing the first aid by using one hand is a vital point. In some extreme situation, the building stop power supply, this small box will be very hard to find in dark. So, we may provide lights by using luminous material or install a LED light on the box.
 
-### Secondly, the requirements of the first aid kit are different, which base on variety of legislation or regulation in a given area. So, we researched on  the first aid kit requirements in Halifax and, we classify these first aid tools in category, which help us to arrange the layout.
+* Secondly, the requirements of the first aid kit are different, which base on variety of legislation or regulation in a given area. So, we researched on  the first aid kit requirements in Halifax and, we classify these first aid tools in category, which help us to arrange the layout.
 
 ### After analyzing the research, we come out two directions. First, modularization; Second "VENDING/DISPENSING MACHINE".
 
