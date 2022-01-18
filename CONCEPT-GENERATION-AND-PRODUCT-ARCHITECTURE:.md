@@ -2,7 +2,7 @@
 |Sl.No |Functions from User's perspective |Functions from Designer's perspective|
 |-----|------------------|---------|
 |1.|Carry basic first aid items |Build separate compartments to store items compactly |
-|2|detect the user | by sensing the card|
+|2|Detect the user's input | by sensing the card|
 |  |         | Display the message "select your item"|
 |3.|Accept the response |Accept user's input |
 |  |     |Validate the response |
@@ -11,8 +11,8 @@
 |4.|Select the item |detect the code of selected item |
 |  |     |process the code of selected item|
 |   |      | reach the correct item compartment |
-|5| collect the item| move to dispense outlet| 
-|6.|Dispense the items |Send signal of completion of taSK|
+|5| Collect the items| move to dispense outlet| 
+|6.|Dispense the items |Send signal of completion of task|
 
 
 #  4.2 FUNCTION TREE
