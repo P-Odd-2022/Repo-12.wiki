@@ -16,3 +16,16 @@
 
 
 #  4.2 FUNCTION TREE
+
+
+
+
+
+
+
+
+
+4.3 MORPHOLOGICAL CHART:-
+|SL.NO |FUNCTIONS| MEANS-1| MEANS-2 | MEANS-3 | MEANS-4 |
+|------|--------|---------|---------|---------|---------|
+|1| Sensing|
