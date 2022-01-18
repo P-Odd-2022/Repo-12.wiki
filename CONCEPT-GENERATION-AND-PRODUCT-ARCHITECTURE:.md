@@ -25,7 +25,7 @@
 
 
 
-4.3 MORPHOLOGICAL CHART:-
+## 4.3 MORPHOLOGICAL CHART:-
 |SL.NO |FUNCTIONS| MEANS-1| MEANS-2 | MEANS-3 | MEANS-4 |
 |------|--------|---------|---------|---------|---------|
 |1.| Sensing |IR Sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/github.jpg?raw=true) | Touch sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/b.jpg) |Electro optical sensors![](https://github.com/P-Odd-2022/Repo-12/blob/main/a.jpg) | Radio frequency identification![](https://github.com/P-Odd-2022/Repo-12/blob/main/c.jpg)|
