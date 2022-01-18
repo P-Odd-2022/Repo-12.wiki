@@ -1,7 +1,7 @@
 # Need Statement :-
 
 ## _In present pandemic situation an institution needs a First aid kit in laboratory which dispenses cotton, bandages and ointment etc._
-
+![green-first-aid-sign-with-cross-symbol-vector-id1156923014](https://user-images.githubusercontent.com/97144449/149967806-9b923268-8b45-4293-ac53-c7da32452679.jpg)
 ## Engineering Exploration-
 
 “Engineering Exploration” is one of the unique outcomes of innovative education in undergraduate engineering this is team-taught course that focuses on problem solving, Engineering Design, Multi-disciplinary skills, Ethics and Data Acquisition and analysis. This course is co-designed and co-taught by faculty members drawn from multiple engineering disciplines & it follows Project Based Learning procedure. Students work in teams to solve identified problems. This course serve as a platform for peer learning and push students in Multi-disciplinary design thinking and this course is very very helpful to develop our skills in defining solutions to various problems and to implement better ideas to existing solutions.
