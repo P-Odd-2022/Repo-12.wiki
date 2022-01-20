@@ -1,4 +1,4 @@
- # 4.1 Establishing Functions
+ # 4.1 ESTABLISHING FUNCTIONS
 |Sl.No |Functions from User's perspective |Functions from Designer's perspective|
 |-----|------------------|---------|
 |1.|Carry basic first aid items |Build separate compartments to store items compactly |
@@ -25,11 +25,15 @@
 
 
 
-## 4.3 MORPHOLOGICAL CHART:-
+#  4.3 MORPHOLOGICAL CHART:-
 |SL.NO |FUNCTIONS| MEANS-1| MEANS-2 | MEANS-3 | MEANS-4 |
 |------|--------|---------|---------|---------|---------|
 |1.| Sensing |IR Sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/github.jpg?raw=true) | Touch sensor![](https://github.com/P-Odd-2022/Repo-12/blob/main/b.jpg) |Electro optical sensors![](https://github.com/P-Odd-2022/Repo-12/blob/main/a.jpg?raw=true) | Radio frequency identification![](https://github.com/P-Odd-2022/Repo-12/blob/main/c.jpg)|
 |2.|Input |Display buttons![](https://github.com/P-Odd-2022/Repo-12/blob/main/k.jpg?raw=true) | Bluetooth module ![](https://github.com/P-Odd-2022/Repo-12/blob/main/l.jpg?raw=true) |Touch screen ![](https://github.com/P-Odd-2022/Repo-12/blob/main/m.jpg?raw=true)|
 |3.| Dispensing components | Spring ![](https://github.com/P-Odd-2022/Repo-12/blob/main/d.jpg?raw=true)| metal spiral![](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/94d86c7547260aa00b21145379f7528b1ec24272/e.jpg) | Conveyer belt ![](https://github.com/P-Odd-2022/Repo-12/blob/main/f.jpg?raw=true)|
 |4.| Indications |Buzzer![](https://github.com/P-Odd-2022/Repo-12/blob/main/h.jpg?raw=true) | LED Bulb lightening ![](https://github.com/P-Odd-2022/Repo-12/blob/main/j.jpg?raw=true)|
+
+# CONCEPT DESIGNS:
+
+
 
