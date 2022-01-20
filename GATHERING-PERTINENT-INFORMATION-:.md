@@ -1,10 +1,10 @@
-# Need Statement :-
+# Need Statement:
 
 ## _In present pandemic situation an institution needs a First aid kit in laboratory which dispenses cotton, bandages and ointment etc._
 ![](https://github.com/P-Odd-2022/Repo-12/blob/main/first%20aid.jpg?raw=true)
 
 
-## Engineering Exploration-
+## Engineering Exploration:
 
 “Engineering Exploration” is one of the unique outcomes of innovative education in undergraduate engineering this is team-taught course that focuses on problem solving, Engineering Design, Multi-disciplinary skills, Ethics and Data Acquisition and analysis. This course is co-designed and co-taught by faculty members drawn from multiple engineering disciplines & it follows Project Based Learning procedure. Students work in teams to solve identified problems. This course serve as a platform for peer learning and push students in Multi-disciplinary design thinking and this course is very very helpful to develop our skills in defining solutions to various problems and to implement better ideas to existing solutions.
 
@@ -32,7 +32,7 @@ As a solution to our need we have designed a semiautomatic vending machine for t
 |6.|A4988 Stepper motor drivers|The A4988 driver allows microstepping by allowing intermediate step locations. This is achieved by energizing the coils with intermediate current levels.  |![Stepper motor driver](https://a.pololu-files.com/picture/0J10063.600x480.jpg?43ffa6383ebfb6fc12e943ec55a4e90c)|https://lastminuteengineers.com/a4988-stepper-motor-driver-arduino-tutorial/#:~:text=The%20A4988%20driver%20allows%20microstepping,give%20800%20microsteps%20per%20revolution. |
 |7.|12V 2A Power supply|
    
-## Different Types of Models
+## DIFFERENT TYPES OF MODELS:
 
 ### 1.Face Mask Vending Machine. 
 ![Face Mask Vending Machine](https://html.scribdassets.com/5nlj6x5e688rcq8h/images/8-2f9de18145.jpg)
