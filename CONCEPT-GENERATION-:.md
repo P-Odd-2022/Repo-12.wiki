@@ -40,3 +40,7 @@
 
 ## DESIGN 2:
 ![Automated Medicine Vending Machine](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/28f5e0557d07b864ea015104a1cd9a2c4c6a2988/2022-01-22-09-09-50-623.jpg)
+
+DESIGN 3:
+
+
