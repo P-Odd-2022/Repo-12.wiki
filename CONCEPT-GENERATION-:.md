@@ -38,5 +38,5 @@
 
 ![IMG_20220120_231953-01](https://user-images.githubusercontent.com/97144449/150394445-471ef054-5ee2-4140-985e-c389df7ceea3.jpeg)
 
-
+## DESIGN 2:
 ![Automated Medicine Vending Machine](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/28f5e0557d07b864ea015104a1cd9a2c4c6a2988/2022-01-22-09-09-50-623.jpg)
