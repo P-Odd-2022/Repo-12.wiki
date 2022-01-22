@@ -41,15 +41,18 @@
 ## DESIGN 2:
 ![Automated Medicine Vending Machine](https://raw.githubusercontent.com/P-Odd-2022/Repo-12/28f5e0557d07b864ea015104a1cd9a2c4c6a2988/2022-01-22-09-09-50-623.jpg)
 
-## DESIGN 3:
-
 
 ![](https://github.com/P-Odd-2022/Repo-12/blob/main/2.jpg?raw=true)
 
 
-## DESIGN 4
+## DESIGN 3
 
 ![](https://github.com/P-Odd-2022/Repo-12/blob/main/1.jpg?raw=true)
+
+
+## DESIGN 4
+
+![](https://github.com/P-Odd-2022/Repo-12/blob/8684b048e5f8ec72d44431bb150582a237a99e19/WhatsApp%20Image%202022-01-22%20at%206.32.19%20PM.jpeg?raw=true)
 
 
 
