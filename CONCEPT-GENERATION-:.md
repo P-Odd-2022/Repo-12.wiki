@@ -2,7 +2,7 @@
 |Sl.No |Functions from User's perspective |Functions from Designer's perspective|
 |-----|------------------|---------|
 |1.|Carry basic first aid items |Build separate compartments to store items compactly |
-|2|Detect the user's input | by sensing the card|
+|2|Detect the user's input |Sense the card|
 |  |         | Display the message "select your item"|
 |3.|Accept the response |Accept user's input |
 |  |     |Validate the response |
