@@ -2,14 +2,15 @@
 4.1 ASSIGN WEIGHTS TO THE OBJECTIVE:-
 |SL NO  | OBJECTIVES  | WEIGHTS  |
 |-------|-------------|----------|
-|1.|
-|2.|
-|3.|
-|4.|
-|5.|
-|6.|
-|7.|
-|8.|
+|1.|Aesthetics|4|
+|2.|cost|2|
+|3.|Installation|1|
+|4.|Ease of use|8|
+|5.|Maintance |4|
+|6.|safety|6|
+|7.|Space|2|
+|8.|Durability|3|
+|9.|Efficiency|5|
 
 
 
