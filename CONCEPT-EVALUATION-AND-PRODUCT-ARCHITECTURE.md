@@ -1,5 +1,5 @@
 
-4.1 ASSIGN WEIGHTS TO THE OBJECTIVE:-
+### 4.1 ASSIGN WEIGHTS TO THE OBJECTIVE:-
 |SL NO  | OBJECTIVES  | WEIGHTS  |
 |-------|-------------|----------|
 |1.|Aesthetics|4|
@@ -14,7 +14,7 @@
 
 
 
-4.2 PUGH CHART:-
+## 4.2 PUGH CHART:-
 
 |SL NO|DESIGN OBJECTIVES| WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
 |-----|-----------------|-----------|----------|----------|----------|----------|
