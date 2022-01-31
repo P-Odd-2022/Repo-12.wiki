@@ -58,3 +58,9 @@
 
 # FUNCTIONAL CLUSTERING:
 ![Picsart_22-01-28_21-04-53-910](https://user-images.githubusercontent.com/97144449/151737675-e63fac85-24a8-4a6d-b242-7ee405caadb8.jpg)
+
+
+
+
+![Screenshot_20220129-104401~2](https://user-images.githubusercontent.com/97144449/151737883-0227a14c-b636-4427-aa58-08c89f100f97.png)
+
