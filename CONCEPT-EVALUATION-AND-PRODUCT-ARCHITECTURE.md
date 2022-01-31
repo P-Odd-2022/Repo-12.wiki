@@ -55,3 +55,6 @@
 
 # SELECTED CONCEPT DESIGN
 ![IMG_20220128_205641](https://user-images.githubusercontent.com/97144449/151737518-5ebbe13d-3e61-4040-967d-e07e04ca5b65.jpg)
+
+# FUNCTIONAL CLUSTERING:
+![Picsart_22-01-28_21-04-53-910](https://user-images.githubusercontent.com/97144449/151737675-e63fac85-24a8-4a6d-b242-7ee405caadb8.jpg)
