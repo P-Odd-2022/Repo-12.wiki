@@ -18,7 +18,7 @@
 
 |SL NO|DESIGN OBJECTIVES| WEIGHTAGE | DESIGN 1 | DESIGN 2 | DESIGN 3 | DESIGN 4 |
 |-----|-----------------|-----------|----------|----------|----------|----------|
-|1.|Aesthetics|4 |+ | - | D |- |
+|1.|AESTHETICS|4 |+ | - | D |- |
 |2.|COST|7|-|-||+|
 |3.|INSTALLATION|1|+|+|A|-|
 |4.|EASE OF USE |8|++|+||+|
@@ -31,6 +31,12 @@
 |  | - SCORE || 09|22  | |17|
 |   | TOTAL | | 33| -04| |06 |
 
+
+## 4.3 Justifications for the score given 
+
+|SI NO | DESIGN |OBJECTIVE | SOCRE GIVEN |JUSTIFICATION FOR THE SCORE GIVEN |
+|------|--------|----------|-------------|----------------------------------|
+|1|DESIGN 3 | 
 
 
 
